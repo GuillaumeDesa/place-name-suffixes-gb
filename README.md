@@ -109,4 +109,4 @@ Hywel Wyn Owen, *Place-Names of Wales*.
 ## Citation
 
 If you use this app in published work, please cite OS Open Names and this
-repository (Desagulier, 2026 and Github URL).
+repository (Desagulier, 2026 and [https://github.com/GuillaumeDesa/place-name-suffixes-gb](https://github.com/GuillaumeDesa/place-name-suffixes-gb)).
